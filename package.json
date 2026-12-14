@@ -1,7 +1,7 @@
 {
   "name": "atul-ai-server",
   "version": "1.0.0",
-  "description": "Backend server for Atul AI app",
+  "description": "Backend server for Atul AI app with auto-fallback and self-healing helpers",
   "main": "server.js",
   "type": "module",
   "scripts": {
