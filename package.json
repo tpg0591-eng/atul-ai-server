@@ -1,12 +1,14 @@
 {
   "name": "atul-ai-server",
   "version": "1.0.0",
-  "description": "Server setup for Replicate, Fal.ai, Poe AI, and OpenAI",
+  "description": "Backend server for Atul AI app",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^4.21.2"
   }
 }
